@@ -1,10 +1,10 @@
-#AHORCADO
+# AHORCADO
 
 
 
 
-##GUIA DE USO
-###MENÚ
+## GUIA DE USO
+### MENÚ
 La función **menú** comienza dando dos opciones, empezar a jugar o abandonar el juego.
 A-_Jugar_
 B-_Salir del juego_
@@ -13,7 +13,7 @@ Al pulsar A, el programa le dará la bienvenida al usuario y mostrará por panta
 A-_Solitario_: juego entre la computadora y el usuario.
 B-_En equipo_: juego entre dos equipos que compiten entre ellos.
 ![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/bienvenida.PNG)
-####EN EQUIPO
+#### EN EQUIPO
 Una vez el usuario elija la opción de **jugar en equipo** (B):
 ![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/modo%20equipo.PNG)
 Aparecerán dos opciones: 
