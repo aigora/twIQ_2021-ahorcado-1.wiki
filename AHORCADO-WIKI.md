@@ -5,7 +5,7 @@
 
 ## GUIA DE USO
 ### MENÚ
-La función **menú** comienza dando dos opciones, empezar a jugar o abandonar el juego.
+La función **menú** comienza dando dos opciones:
 
 A-_Jugar_
 
