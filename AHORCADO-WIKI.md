@@ -11,15 +11,20 @@ A-_Jugar_
 
 B-_Salir del juego_
 ![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/equipo/inicio%20ahorcado.PNG)
+
 Al pulsar _A_, el programa le dará la bienvenida al usuario y mostrará por pantalla los diversos modo de juego: 
 
 A-_Solitario_: juego entre la computadora y el usuario.
 
 B-_En equipo_: juego entre dos equipos que compiten entre ellos.
+
 ![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/bienvenida.PNG)
+
 #### EN EQUIPO
 Una vez el usuario elija la opción de **jugar en equipo** (B):
+
 ![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/modo%20equipo.PNG)
+
 Aparecerán dos opciones: 
 
 A-_Instrucciones_: mostrará el funcionamiento del modo equipos y los pasos a seguir.
