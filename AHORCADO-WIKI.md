@@ -6,7 +6,9 @@
 ## GUIA DE USO
 ### MENÚ
 La función **menú** comienza dando dos opciones, empezar a jugar o abandonar el juego.
+
 A-_Jugar_
+
 B-_Salir del juego_
 ![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/inicio.PNG)
 Al pulsar A, el programa le dará la bienvenida al usuario y mostrará por pantalla los diversos modo de juego: 
