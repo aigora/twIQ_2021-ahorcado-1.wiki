@@ -10,7 +10,7 @@ La función **menú** comienza dando dos opciones, empezar a jugar o abandonar e
 A-_Jugar_
 
 B-_Salir del juego_
-![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/inicio.PNG)
+![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/equipo/inicio%20ahorcado.PNG)
 Al pulsar _A_, el programa le dará la bienvenida al usuario y mostrará por pantalla los diversos modo de juego: 
 
 A-_Solitario_: juego entre la computadora y el usuario.
@@ -23,6 +23,7 @@ Una vez el usuario elija la opción de **jugar en equipo** (B):
 Aparecerán dos opciones: 
 
 A-_Instrucciones_: mostrará el funcionamiento del modo equipos y los pasos a seguir.
+
 ![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/equipo/instrucciones.PNG)
 
 B-_Empezar_: comenzará la partida
@@ -32,6 +33,7 @@ B-_Empezar_: comenzará la partida
 ![](com/aigora/twIQ_2021-ahorcado-1/blob/master/images/equipo/nombre%20equipos.PNG)
 
 2. El primer equipo introducirá una palabra, la cual debe adivinar el equipo 2.
+
 ![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/equipo/palabra%20introducida%20equipo%201.PNG)
 
 **A continuación empieza la partida del equipo 2**  
@@ -51,7 +53,8 @@ B-_Empezar_: comenzará la partida
 
 * Cuando el equipo acierte la palabra entera, el programa les felicitará mostrando el siguiente mensaje por pantalla:
 
-![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/equipo/palabra%20acertada.PNG)
+![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/equipo/acierto.PNG)
+
 * Al contrario cuando agoten las **8** oportunidades, la ronda acabará:
 
 ![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/equipo/fallos%20equipo.PNG)
