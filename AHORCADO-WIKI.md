@@ -35,7 +35,7 @@ B-_Empezar_: comenzará la partida
 
 1. Cada equipo tendrá que introducir su nombre:
 
-![](com/aigora/twIQ_2021-ahorcado-1/blob/master/images/equipo/nombre%20equipos.PNG)
+![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/equipo/nombre%20equipos.PNG)
 
 2. El primer equipo introducirá una palabra, la cual debe adivinar el equipo 2.
 
