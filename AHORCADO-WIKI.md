@@ -11,34 +11,50 @@ A-_Jugar_
 
 B-_Salir del juego_
 ![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/inicio.PNG)
-Al pulsar A, el programa le dará la bienvenida al usuario y mostrará por pantalla los diversos modo de juego: 
+Al pulsar _A_, el programa le dará la bienvenida al usuario y mostrará por pantalla los diversos modo de juego: 
+
 A-_Solitario_: juego entre la computadora y el usuario.
+
 B-_En equipo_: juego entre dos equipos que compiten entre ellos.
 ![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/bienvenida.PNG)
 #### EN EQUIPO
 Una vez el usuario elija la opción de **jugar en equipo** (B):
 ![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/modo%20equipo.PNG)
 Aparecerán dos opciones: 
+
 A-_Instrucciones_: mostrará el funcionamiento del modo equipos y los pasos a seguir.
 ![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/equipo/instrucciones.PNG)
+
 B-_Empezar_: comenzará la partida
+
 1. Cada equipo tendrá que introducir su nombre:
+
 ![](com/aigora/twIQ_2021-ahorcado-1/blob/master/images/equipo/nombre%20equipos.PNG)
 2. El primer equipo introducirá una palabra, la cual debe adivinar el equipo 2.
 ![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/equipo/palabra%20introducida%20equipo%201.PNG)
-< A continuación empieza la partida del equipo 2>
+
+** A continuación empieza la partida del equipo 2**  
+
 * Irán introduciendo letras:
 ![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/equipo/letra%20equipo%202.PNG) 
+
 *  Hasta que acierten alguna letra contenida en la palabra, donde los aciertos irán sumándose.
 ![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/equipo/juego%20equipo%202.PNG)
+
 *  O a su vez falle, es decir introduzca letras que no pertenecen a la palabra, donde las oportunidades irán restándose.
+
 ![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/equipo/letras%20falladas.PNG)
 * Estas letras falladas se van guardando y mostrándose al jugador.
+
 * Cuando el equipo acierte la palabra entera, el programa les felicitará mostrando el siguiente mensaje por pantalla:
+
 ![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/equipo/palabra%20acertada.PNG)
 * Al contrario cuando agoten las 8 oportunidades, la ronda acabará:
+
 ![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/equipo/fallos%20equipo.PNG)
+
 Esto se repetirá para el equipo 1, donde el equipo 2 será quien les escriba su palabra a adivinar. 
+
 
 
 
