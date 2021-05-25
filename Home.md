@@ -1,0 +1,1 @@
+![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/Captura%20de%20pantalla%20(82).png)
