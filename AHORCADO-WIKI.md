@@ -66,6 +66,12 @@ B-_Empezar_: comenzará la partida
 
 Esto se repetirá para el equipo 1, donde el equipo 2 será quien les escriba su palabra a adivinar. 
 
+Al final de las 3 rondas, cuando acabe el juego, se mostrará los puntos obtenidos por cada equipo.
+
+* Valiendo cada palabra adivinada 10 puntos:
+
+![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/equipo/puntos.PNG)
+
 
 
 
