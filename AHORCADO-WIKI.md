@@ -30,15 +30,17 @@ B-_Empezar_: comenzará la partida
 1. Cada equipo tendrá que introducir su nombre:
 
 ![](com/aigora/twIQ_2021-ahorcado-1/blob/master/images/equipo/nombre%20equipos.PNG)
+
 2. El primer equipo introducirá una palabra, la cual debe adivinar el equipo 2.
 ![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/equipo/palabra%20introducida%20equipo%201.PNG)
 
 **A continuación empieza la partida del equipo 2**  
-
 * Irán introduciendo letras:
+
 ![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/equipo/letra%20equipo%202.PNG) 
 
 *  Hasta que acierten alguna letra contenida en la palabra, donde los aciertos irán sumándose.
+
 ![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/equipo/letra%20acertada.PNG)
 
 *  O a su vez falle, es decir introduzca letras que no pertenecen a la palabra, donde las oportunidades irán restándose.
