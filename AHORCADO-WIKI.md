@@ -50,7 +50,7 @@ Una vez el usuario haya elegido la opción **jugar en solitario** (A):
 
 ![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/solitario/acertar%202%20post%203%20fallos.png)
 
-* Y así sucesivamente hasta que fallas o ganas. Si fallas todas te aparecerá game over y pasaras a la siguiente palabra:
+* Y así sucesivamente hasta que pierdes o ganas. Si fallas todas te aparecerá "game over" y pasarás a la siguiente palabra:
 
 ![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/solitario/game%20over.png)
 
