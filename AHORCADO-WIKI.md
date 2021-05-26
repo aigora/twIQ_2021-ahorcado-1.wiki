@@ -161,9 +161,9 @@ Hemos utilizado `system("cls")` para hacer una limpieza en la consola, es decir,
 Para que las palabras a adivinar que estan dentro del fichero aparezcan de forma aleatoria en cada nivel hemos utilizado:
 Declarando como variable ` srand(time(NULL));`
 
-```if (i<3)  aleatorio = (int)rand()%20;
-   else if (i<6)  aleatorio =(int)20+rand()%20;
-   else aleatorio =(int)40+rand()%20;```
+``` if (i<3)  aleatorio = (int)rand()%20;
+    else if (i<6)  aleatorio =(int)20+rand()%20;
+    else aleatorio =(int)40+rand()%20; ```
 
 
 
