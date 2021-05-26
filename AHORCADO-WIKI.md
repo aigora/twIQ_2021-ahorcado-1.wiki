@@ -22,30 +22,39 @@ B-_En equipo_: juego entre dos equipos que compiten entre ellos.
 
 ### EN SOLITARIO
 1. Primero el usuario debe introducir su nombre:
+
 ![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/solitario/nombre.png)
 
 2. A continuación se empieza a jugar. Te aparece una pista sobre la palabra y te pide que introduzcas una letra.
+
 ![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/solitario/paso%201.png)
 
 * Introduces la letra y te aparecerá esto si aciertas:
+
 ![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/solitario/poner%20letra.png)
 
 * En el caso anterior se acertó la letra y te aparece en numero de aciertos y la letra en la palabra. Si fallamos una se empieza a dibujar el muñeco, aparecen la cantidad de oportunidades que te quedan y abajo la letra que has fallado.
+
 ![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/solitario/fallar%20letra.png)
 
 * Si se sigue fallando:
+
 ![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/solitario/fallar%203%20letras.png)
 
 * Se vuelve a acertar:
+
 ![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/solitario/acertar%202%20post%203%20fallos.png)
 
 * Y así sucesivamente hasta que fallas o ganas. Si fallas todas te aparecerá game over y pasaras a la siguiente palabra:
+
 ![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/solitario/game%20over.png)
 
 * Adivinando la palabra, te felicitan y continuas. En esta imagen también aparece como si repites una palabra, se te recuerda.
+
 ![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/solitario/enhorabuena.png)
 
 > En total hay que adivinar 9 palabras.  Por cada tres va aumentando el nivel de dificultad, lo cual se indica con el nivel. 
+
 * Nivel 1(Fácil)
 
 * Nivel 2(Intermedio)
@@ -111,6 +120,10 @@ Al final de las 3 rondas, cuando acabe el juego, se mostrará los puntos obtenid
 
 FICHERO 
 Tenemos un fichero de entrada en el cual aparece la palabra, un numero(su nivel) y su pista:
+
+![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/solitario/fichero.png)
+
+En el código, hemos hecho una función para la llamada del fichero.
 
 ### DIAGRAMA DE FLUJO
 ![] (https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/Diagrama%20de%20flujo.pdf)
