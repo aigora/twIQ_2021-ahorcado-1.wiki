@@ -38,7 +38,7 @@ Una vez el usuario haya elegido la opción **jugar en solitario** (A):
 
 ![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/solitario/poner%20letra.png)
 
-* En el caso anterior se acertó la letra y te aparece en numero de aciertos y la letra en la palabra. Si fallamos una se empieza a dibujar el muñeco, aparecen la cantidad de oportunidades que te quedan y abajo la letra que has fallado.
+* En el caso anterior se acertó la letra y te aparece en numero de aciertos y la letra en la palabra. Si fallamos una se empieza a dibujar el muñeco (creado mediante la función `void dibujo(int fallos)`. También aparece la cantidad de oportunidades que te quedan y abajo la letra que has fallado.
 
 ![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/solitario/fallar%20letra.png)
 
