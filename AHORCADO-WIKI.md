@@ -10,7 +10,7 @@ La idea inicial del proyecto se basaba en el juego popular del ahorcado. Decidim
 
 De manera general, añadimos a las dos formas de juego una serie de mejoras:
 * Cuando fallas una letra se va creando el dibujo típico del ahorcado (cabeza, cuerpo, brazos...) hasta tener como máximo ocho fallos. Además las letras que vas fallando salen debajo del dibujo tras la frase "letras falladas".
-* Al acertar una letra se va sumando el número de letras acertadas y si repites una letra que ya está puesta, te saltará un mensaje que dice "ya has puesto esa letra".                       
+    * Al acertar una letra se va sumando el número de letras acertadas y si repites una letra que ya está puesta, te saltará un mensaje que dice "ya has puesto esa letra".                       
 
 
 ## GUÍA DE USO
