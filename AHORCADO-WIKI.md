@@ -24,10 +24,11 @@ B-_En equipo_: juego entre dos equipos que compiten entre ellos.
 Primero el usuario debe introducir su nombre:
 ![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/solitario/nombre.png)
 
-A continuación se empieza a jugar. Te pide que introduzcas una letra.
+A continuación se empieza a jugar. Te aparece una pista sobre la palabra y te pide que introduzcas una letra.
 ![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/solitario/paso%201.png)
 
-
+Introduces la letra y te aparecerá esto:
+![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/solitario/poner%20letra.png)
 
 #### EN EQUIPO
 Una vez el usuario elija la opción de **jugar en equipo** (B):
