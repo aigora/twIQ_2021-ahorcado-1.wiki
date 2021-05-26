@@ -121,7 +121,7 @@ Al final de las 3 rondas, cuando acabe el juego, se mostrará los puntos obtenid
 FICHERO 
 Tenemos un fichero de entrada en el cual aparece la palabra, un numero(su nivel) y su pista:
 
-![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/solitario/fichero.png)
+![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/solitario/fichero%20(2).png)
 
 En el código, hemos hecho una función para la llamada del fichero.
 
