@@ -56,7 +56,7 @@ B-_En equipo_: juego entre dos equipos que compiten entre ellos.
 > En total hay que adivinar 9 palabras.  Por cada tres va aumentando el nivel de dificultad, lo cual se indica con el nivel. 
 
 * Nivel 1(Fácil)
-
+![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/solitario/nivel%201.png)
 * Nivel 2(Intermedio)
 ![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/solitario/nivel%202%20bn.png)
 * Nivel 3 (Difícil)
