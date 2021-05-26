@@ -42,7 +42,7 @@ B-_En equipo_: juego entre dos equipos que compiten entre ellos.
 * Y así sucesivamente hasta que fallas o ganas. Si fallas todas te aparecerá game over y pasaras a la siguiente palabra:
 ![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/solitario/game%20over.png)
 
-* Adivinando la palabra, te felicitan y continuas.
+* Adivinando la palabra, te felicitan y continuas. En esta imagen también aparece como si repites una palabra, se te recuerda.
 ![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/solitario/enhorabuena.png)
 
 > En total hay que adivinar 9 palabras.  Por cada tres va aumentando el nivel de dificultad, lo cual se indica con el nivel. 
@@ -54,6 +54,8 @@ B-_En equipo_: juego entre dos equipos que compiten entre ellos.
 ![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/solitario/nivel%203.png)
 
 > Por cada palabra adivinada, se sumaran puntos y tu resultado se mostrará al final. Las del nivel uno valen 5 puntos, las del nivel dos 10 puntos y las del nivel tres 15 puntos.
+
+![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/solitario/puntos.png)
 
 #### EN EQUIPO
 Una vez el usuario elija la opción de **jugar en equipo** (B):
