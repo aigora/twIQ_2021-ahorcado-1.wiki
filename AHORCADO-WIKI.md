@@ -49,7 +49,7 @@ B-_En equipo_: juego entre dos equipos que compiten entre ellos.
 * Nivel 1(Fácil)
 
 * Nivel 2(Intermedio)
-![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/solitario/nivel%202.png)
+![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/solitario/nivel%202%20bn.png)
 * Nivel 3 (Difícil)
 https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/solitario/nivel%203.png
 
