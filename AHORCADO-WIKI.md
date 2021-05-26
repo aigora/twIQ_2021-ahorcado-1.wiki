@@ -144,7 +144,7 @@ Se utiliza al principio del código:
 Hemos añadido algunos recursos extras para mejorar nuestro programa:
 * **Colores y cambio de color**
 
-Con la función `system COLOR _xy_` donde _x_ es el color del fondo e _y_ el color de la letra.
+Con la función `system ("COLOR _xy_")` donde _x_ es el color del fondo e _y_ el color de la letra.
 Para el cambio de color hemos utilizado `system ("PAUSE") ` con esta función pasa de un color a otro.
 
 * **Sonido**
