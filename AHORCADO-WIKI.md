@@ -123,7 +123,7 @@ Al final de las 3 rondas, cuando acabe el juego, se mostrará los puntos obtenid
 
 ![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/equipo/puntos.PNG)
 
-_FICHERO_
+### FICHERO
  
 Tenemos un fichero de entrada en el cual aparece la palabra, un número (su nivel), otro número(su valor) y su pista:
 
