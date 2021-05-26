@@ -133,6 +133,7 @@ Se utiliza al principio del código:
 
 ### DIAGRAMA DE FLUJO
 ![] (https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/Diagrama%20de%20flujo.pdf)
+https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/Diagrama%20de%20flujo.png
 
 
 
