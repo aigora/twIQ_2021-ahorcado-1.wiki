@@ -42,9 +42,15 @@ Se vuelve a acertar:
 Y asi sucesivamente hasta que fallas o ganas. Si fallas todas te aparecerá game over y pasaras a la siguiente palabra:
 ![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/solitario/game%20over.png)
 
-Adivinando la palabra, te felicitan y continuas
+Adivinando la palabra, te felicitan y continuas.
+![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/solitario/nivel%202.png)
 
+En total hay que adivinar 9 palabras.  Por cada tres va aumentando el nivel de dificultad, lo cual se indica con el nivel. 
+Nivel 1(Fácil)
 
+Nivel 2(Intermedio)
+![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/solitario/nivel%202.png)
+Nivel 3 (Difícil)
 
 
 #### EN EQUIPO
