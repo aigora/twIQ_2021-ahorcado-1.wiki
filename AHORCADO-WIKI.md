@@ -9,9 +9,9 @@ La idea inicial del proyecto se basaba en el juego popular del ahorcado. Decidim
 - En el modo equipos cambiamos la manera de jugar y esta vez serán los propios jugadores quienes elijan las palabras que su rival tendrá que adivinar. Después de trabajar en ello añadimos que cada equipo va sumando puntos, hasta que al final hay un ganador
 
 De manera general, añadimos a las dos formas de juego una serie de mejoras:
-    * Cuando fallas una letra se va creando el dibujo típico del ahorcado (cabeza, cuerpo, brazos...) hasta tener como máximo ocho fallos. Además las letras que vas fallando salen debajo del dibujo tras la frase "letras falladas".
-        * Al acertar una letra se va sumando el número de letras acertadas y si repites una letra que ya está puesta, te saltará un mensaje que dice "ya has puesto esa letra".
-            * También hemos hecho que el programa emita un sonido cuando pierdes, acompañado del mensaje "GAME OVER".                       
+* Cuando fallas una letra se va creando el dibujo típico del ahorcado (cabeza, cuerpo, brazos...) hasta tener como máximo ocho fallos. Además las letras que vas fallando salen debajo del dibujo tras la frase "letras falladas".
+    * Al acertar una letra se va sumando el número de letras acertadas y si repites una letra que ya está puesta, te saltará un mensaje que dice "ya has puesto esa letra".
+        * También hemos hecho que el programa emita un sonido cuando pierdes, acompañado del mensaje "GAME OVER".                       
 
 
 ## GUÍA DE USO
