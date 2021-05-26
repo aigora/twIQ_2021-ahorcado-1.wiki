@@ -51,7 +51,7 @@ B-_En equipo_: juego entre dos equipos que compiten entre ellos.
 * Nivel 2(Intermedio)
 ![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/solitario/nivel%202%20bn.png)
 * Nivel 3 (Difícil)
-https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/solitario/nivel%203.png
+![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/solitario/nivel%203.png)
 
 > Por cada palabra adivinada, se sumaran puntos y tu resultado se mostrará al final. Las del nivel uno valen 5 puntos, las del nivel dos 10 puntos y las del nivel tres 15 puntos.
 
