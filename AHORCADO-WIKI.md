@@ -30,10 +30,13 @@ A continuación se empieza a jugar. Te aparece una pista sobre la palabra y te p
 Introduces la letra y te aparecerá esto si aciertas:
 ![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/solitario/poner%20letra.png)
 
-En el caso anterior se acertó la letra y te aparece en numero de aciertos y el la propia palabra. Si fallamos una se empieza a dibujar el muñeco, aparecen la cantidad de oportunidades que te queda y abajo la letra que has fallado.
+En el caso anterior se acertó la letra y te aparece en numero de aciertos y la letra en la palabra. Si fallamos una se empieza a dibujar el muñeco, aparecen la cantidad de oportunidades que te quedan y abajo la letra que has fallado.
 ![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/solitario/fallar%20letra.png)
 
-Vamos a seguir fallando:
+Si se sigue fallando:
+![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/solitario/fallar%203%20letras.png)
+
+Se vuelve a acertar:
 
 
 #### EN EQUIPO
