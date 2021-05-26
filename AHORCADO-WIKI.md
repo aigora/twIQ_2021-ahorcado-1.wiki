@@ -152,7 +152,7 @@ Para el cambio de color hemos utilizado `system ("PAUSE") ` con esta función pa
 Con un `\a` cuando alguien falle una palabra y a su vez se le agoten las oportunidades que tiene para adivinarla el programa emitirá un sonido para avisar al usuario.
 `printf("GAME OVER\a\n")`
 
-* ** Limpiar la consola **
+* **Limpiar la consola**
 
 Hemos utilizado `system("cls")` para hacer una limpieza en la consola, es decir, borrar lo anterior, esto ayudará al usuario a tener todo más organizado y que no le cause ninguna confusión.
 
@@ -161,9 +161,9 @@ Hemos utilizado `system("cls")` para hacer una limpieza en la consola, es decir,
 Para que las palabras a adivinar que estan dentro del fichero aparezcan de forma aleatoria en cada nivel hemos utilizado:
 Declarando como variable ` srand(time(NULL));`
 
-`if (i<3)  aleatorio = (int)rand()%20;
- else if (i<6)  aleatorio =(int)20+rand()%20;
- else aleatorio =(int)40+rand()%20;`
+```if (i<3)  aleatorio = (int)rand()%20;
+   else if (i<6)  aleatorio =(int)20+rand()%20;
+   else aleatorio =(int)40+rand()%20;```
 
 
 
