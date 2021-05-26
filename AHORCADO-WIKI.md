@@ -110,5 +110,9 @@ Al final de las 3 rondas, cuando acabe el juego, se mostrará los puntos obtenid
 FICHERO 
 Tenemos un fichero de entrada en el cual aparece la palabra, un numero(su nivel) y su pista:
 
+### DIAGRAMA DE FLUJO
+![] (https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/Diagrama%20de%20flujo.pdf)
+
+
 
 
