@@ -144,7 +144,7 @@ Se utiliza al principio del código:
 Hemos añadido algunos recursos extras para mejorar nuestro programa:
 * **Colores y cambio de color**
 
-Con la función `system ("COLOR XY")` donde _X_ es el color del fondo e _Y_ el color de la letra.
+Con la función `system ("COLOR XY")` hemos cambiado el color de la consola y de la letra , donde _X_ es el color del fondo e _Y_ el color de la letra.
 Para el cambio de color hemos utilizado `system ("PAUSE") ` con esta función pasa de un color a otro.
 
 * **Sonido**
@@ -158,7 +158,7 @@ Hemos utilizado `system("cls")` para hacer una limpieza en la consola, es decir,
 
 * **Aleatorio**
 
-Para que las palabras a adivinar que estan dentro del fichero aparezcan de forma aleatoria en cada nivel hemos utilizado:
+Para que las palabras a adivinar,que estan dentro del fichero ,aparezcan de forma aleatoria en cada nivel hemos utilizado:
 Declarando como variable ` srand(time(NULL));`
 
 ```
