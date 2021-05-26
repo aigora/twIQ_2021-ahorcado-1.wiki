@@ -21,7 +21,12 @@ B-_En equipo_: juego entre dos equipos que compiten entre ellos.
 ![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/bienvenida.PNG)
 
 ### EN SOLITARIO
-1. Primero el usuario debe introducir su nombre:
+
+Una vez el usuario haya elegido la opción **jugar en solitario** (A):
+
+![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/solitario/OPCION%20a.png)
+
+1. El usuario debe introducir su nombre:
 
 ![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/solitario/nombre.png)
 
@@ -49,7 +54,7 @@ B-_En equipo_: juego entre dos equipos que compiten entre ellos.
 
 ![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/solitario/game%20over.png)
 
-* Adivinando la palabra, te felicitan y continuas. En esta imagen también aparece como si repites una palabra, se te recuerda.
+* Adivinando la palabra, te felicitan y continuas. En esta imagen también aparece como cuando repites una palabra, se te recuerda.
 
 ![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/solitario/enhorabuena.png)
 
