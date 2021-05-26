@@ -21,39 +21,39 @@ B-_En equipo_: juego entre dos equipos que compiten entre ellos.
 ![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/bienvenida.PNG)
 
 ### EN SOLITARIO
-Primero el usuario debe introducir su nombre:
+1. Primero el usuario debe introducir su nombre:
 ![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/solitario/nombre.png)
 
-A continuación se empieza a jugar. Te aparece una pista sobre la palabra y te pide que introduzcas una letra.
+2. A continuación se empieza a jugar. Te aparece una pista sobre la palabra y te pide que introduzcas una letra.
 ![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/solitario/paso%201.png)
 
-Introduces la letra y te aparecerá esto si aciertas:
+* Introduces la letra y te aparecerá esto si aciertas:
 ![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/solitario/poner%20letra.png)
 
-En el caso anterior se acertó la letra y te aparece en numero de aciertos y la letra en la palabra. Si fallamos una se empieza a dibujar el muñeco, aparecen la cantidad de oportunidades que te quedan y abajo la letra que has fallado.
+* En el caso anterior se acertó la letra y te aparece en numero de aciertos y la letra en la palabra. Si fallamos una se empieza a dibujar el muñeco, aparecen la cantidad de oportunidades que te quedan y abajo la letra que has fallado.
 ![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/solitario/fallar%20letra.png)
 
-Si se sigue fallando:
+* Si se sigue fallando:
 ![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/solitario/fallar%203%20letras.png)
 
-Se vuelve a acertar:
+* Se vuelve a acertar:
 ![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/solitario/acertar%202%20post%203%20fallos.png)
 
-Y así sucesivamente hasta que fallas o ganas. Si fallas todas te aparecerá game over y pasaras a la siguiente palabra:
+* Y así sucesivamente hasta que fallas o ganas. Si fallas todas te aparecerá game over y pasaras a la siguiente palabra:
 ![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/solitario/game%20over.png)
 
-Adivinando la palabra, te felicitan y continuas.
-![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/solitario/nivel%202.png)
+* Adivinando la palabra, te felicitan y continuas.
+![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/solitario/enhorabuena.png)
 
-En total hay que adivinar 9 palabras.  Por cada tres va aumentando el nivel de dificultad, lo cual se indica con el nivel. 
-Nivel 1(Fácil)
+> En total hay que adivinar 9 palabras.  Por cada tres va aumentando el nivel de dificultad, lo cual se indica con el nivel. 
+* Nivel 1(Fácil)
 
-Nivel 2(Intermedio)
+* Nivel 2(Intermedio)
 ![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/solitario/nivel%202.png)
-Nivel 3 (Difícil)
+* Nivel 3 (Difícil)
 https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/solitario/nivel%203.png
 
-Por cada palabra adivinada, se sumaran puntos y tu resultado se mostrará al final. Las del nivel uno valen 5 puntos, las del nivel dos 10 puntos y las del nivel tres 15 puntos.
+> Por cada palabra adivinada, se sumaran puntos y tu resultado se mostrará al final. Las del nivel uno valen 5 puntos, las del nivel dos 10 puntos y las del nivel tres 15 puntos.
 
 #### EN EQUIPO
 Una vez el usuario elija la opción de **jugar en equipo** (B):
