@@ -123,7 +123,7 @@ Tenemos un fichero de entrada en el cual aparece la palabra, un numero(su nivel)
 
 ![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/solitario/fichero%20(2).png)
 
-En el código, hemos hecho una función para la llamada del fichero.
+En el código, hemos hecho la función `char lecturapalabras(strcut datos palabras[])`  para la llamada del fichero.
 
 ![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/solitario/funcion%20fichero.png)
 
