@@ -40,6 +40,9 @@ Se vuelve a acertar:
 ![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/solitario/acertar%202%20post%203%20fallos.png)
 
 Y asi sucesivamente hasta que fallas o ganas. Si fallas todas te aparecerá game over y pasaras a la siguiente palabra:
+![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/images/solitario/game%20over.png)
+
+Adivinando la palabra, te felicitan y continuas
 
 
 
