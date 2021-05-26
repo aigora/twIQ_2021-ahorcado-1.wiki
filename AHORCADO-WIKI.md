@@ -1,9 +1,19 @@
 # AHORCADO
 
+![](https://github.com/aigora/twIQ_2021-ahorcado-1/blob/master/logo.png)
+
+#### CONTENIDO DEL TRABAJO
+
+La idea inicial del proyecto se basaba en el juego popular del ahorcado. Decidimos hacer dos modos: 
+- El modo solitario, que se jugaría de forma que el jugador se tendría que registrar y después el propio juego proporcionaría las palabras, que estarían almacenadas en un fichero. Más adelante, decidimos que habría tres niveles distintos y las palabras se escogerían de manera aleatoria (tres palabras por cada nivel, haciendo un total de nueve palabras). Además añadimos que cada palabra, tenga una pista para hacer que sea más posible adivinar la palabra.
+- En el modo equipos cambiamos la manera de jugar y esta vez serán los propios jugadores quienes elijan las palabras que su rival tendrá que adivinar. Después de trabajar en ello añadimos que cada equipo va sumando puntos, hasta que al final hay un ganador
+
+De manera general, añadimos a las dos formas de juego una serie de mejoras:
+* Cuando fallas una letra se va creando el dibujo típico del ahorcado (cabeza, cuerpo, brazos...) hasta tener como máximo ocho fallos. Además las letras que vas fallando salen debajo del dibujo tras la frase "letras falladas".
+* Al acertar una letra se va sumando el número de letras acertadas y si repites una letra que ya está puesta, te saltará un mensaje que dice "ya has puesto esa letra".                       
 
 
-
-## GUIA DE USO
+## GUÍA DE USO
 ### MENÚ
 El **menú** comienza dando dos opciones:
 
